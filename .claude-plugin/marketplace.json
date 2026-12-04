@@ -3761,7 +3761,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/confluentinc/agent-skills.git",
-        "sha": "914d95eff7ff50513b34bfb9ac97eda7c7fce899"
+        "sha": "e127e024075414d3dcf06a33f5dfd9306d99ca98"
       },
       "homepage": "https://www.confluent.io"
     },
